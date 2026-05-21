@@ -13,6 +13,13 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
+/Assets/UnityFactorySceneHDRP
+/Assets/Vlad Belza
+/Assets/StarterAssets
+/Assets/Electrical Substation
+/Assets/Hovl Studio
+/Assets/Polyzero
+/Assets/Scenes/New Scene.unity
 *.log
 
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.
